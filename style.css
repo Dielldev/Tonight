@@ -234,3 +234,84 @@ button {
   border: 1.5px solid var(--light-gray);
   font-size: 20px;
 }
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--off-white);
+  padding: 6px 16px 6px 6px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: 84px;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  margin: 26px 0 22px;
+}
+
+.hero h1 .serif {
+  font-size: 1.08em;
+}
+
+.hero-sub {
+  font-size: 19px;
+  color: var(--gray);
+  max-width: 470px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.proof {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 44px;
+  font-size: 14px;
+  color: var(--gray);
+}
+
+.proof b {
+  color: var(--black);
+}
+
+.avatars {
+  display: flex;
+}
+
+.avatars img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid var(--white);
+  margin-left: -10px;
+  object-fit: cover;
+}
+
+.avatars img:first-child {
+  margin-left: 0;
+}
+
+.hero-pic {
+  flex: 1;
+  max-width: 560px;
+}
