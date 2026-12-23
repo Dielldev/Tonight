@@ -70,3 +70,19 @@ window.addEventListener("resize", function () {
 makeDots();
 moveSlides();
 
+const fadeBoxes = document.querySelectorAll(".fade-in");
+
+const watcher = new IntersectionObserver(function (entries) {
+  entries.forEach(function (entry) {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      watcher.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.2 });
+
+fadeBoxes.forEach(function (box) {
+  watcher.observe(box);
+});
+
+
