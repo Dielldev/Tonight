@@ -70,6 +70,49 @@ window.addEventListener("resize", function () {
 makeDots();
 moveSlides();
 
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function (e) {
+  e.preventDefault();
+  clearErrors(contactForm);
+
+  const name = document.getElementById("name");
+  const email = document.getElementById("email");
+  const subject = document.getElementById("subject");
+  const message = document.getElementById("message");
+  let ok = true;
+
+  if (name.value.trim() === "") {
+    showError(name, "Please enter your name");
+    ok = false;
+  }
+
+  if (email.value.trim() === "") {
+    showError(email, "Please enter your email");
+    ok = false;
+  } else if (!isEmail(email.value.trim())) {
+    showError(email, "That email doesn't look right");
+    ok = false;
+  }
+
+  if (subject.value.trim() === "") {
+    showError(subject, "Please add a subject");
+    ok = false;
+  }
+
+  if (message.value.trim().length < 20) {
+    showError(message, "Message needs at least 20 characters");
+    ok = false;
+  }
+
+  if (ok) {
+    const msg = document.getElementById("contactMsg");
+    msg.textContent = "Thanks, " + name.value.trim() + "! We got your message and will reply soon.";
+    msg.classList.remove("hidden");
+    contactForm.reset();
+  }
+});
+
 const fadeBoxes = document.querySelectorAll(".fade-in");
 
 const watcher = new IntersectionObserver(function (entries) {

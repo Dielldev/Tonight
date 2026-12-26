@@ -588,3 +588,167 @@ button {
   font-size: 14px;
   font-weight: 800;
 }
+
+.cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding: 90px 72px;
+  border-radius: 34px;
+  color: var(--white);
+  background: linear-gradient(90deg, rgba(15, 20, 32, 0.96) 35%, rgba(15, 20, 32, 0.55)), url("images/map-dark.jpg") center / cover;
+}
+
+.cta h2 {
+  font-size: 68px;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.cta p {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 17px;
+  max-width: 500px;
+  margin-top: 18px;
+}
+
+.contact {
+  display: flex;
+  gap: 80px;
+}
+
+.contact-left {
+  flex: 1;
+}
+
+.contact-left p {
+  color: var(--gray);
+  font-size: 19px;
+  margin-top: 18px;
+}
+
+.contact-info {
+  margin-top: 30px;
+  font-weight: 600;
+}
+
+.contact .card-form {
+  flex: 1.2;
+}
+
+.card-form {
+  background: var(--white);
+  border: 1px solid var(--light-gray);
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: var(--shadow);
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  height: 58px;
+  padding: 0 18px;
+  font-size: 16px;
+  border: 1.5px solid var(--light-gray);
+  border-radius: 16px;
+  background: var(--white);
+  outline: none;
+}
+
+.form-group textarea {
+  height: 150px;
+  padding: 14px 16px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--black);
+}
+
+.form-group.error input,
+.form-group.error select,
+.form-group.error textarea {
+  border-color: var(--red);
+}
+
+.error-text {
+  display: block;
+  color: var(--red);
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.hint {
+  font-size: 13px;
+  color: var(--gray);
+  margin-top: 6px;
+}
+
+.form-msg {
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.form-msg.good {
+  background: #e6f6ee;
+  color: #0b7a4b;
+}
+
+.form-msg.bad {
+  background: #fdecec;
+  color: var(--red);
+}
+
+.stars {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.stars input {
+  display: none;
+}
+
+.stars label {
+  font-size: 34px;
+  line-height: 1;
+  color: var(--light-gray);
+  cursor: pointer;
+  margin: 0;
+}
+
+.stars label:hover,
+.stars label:hover ~ label,
+.stars input:checked ~ label {
+  color: var(--orange);
+}
