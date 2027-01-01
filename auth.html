@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Log in | Tonight</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="auth">
+    <section class="auth-left">
+      <a href="index.html" class="logo">T<span></span>night</a>
+      <div>
+        <h2>Your city,<br><span class="serif">after dark</span>.</h2>
+        <p>Save spots, book tables and get a heads-up before the weekend. It takes 30 seconds.</p>
+      </div>
+    </section>
+
+    <section class="auth-right">
+      <a href="discover.html" class="guest-link">Continue as guest →</a>
+
+      <div class="auth-box">
+        <a href="index.html" class="logo">T<span></span>night</a>
+        <h1 id="authTitle">Welcome back</h1>
+        <p id="authSub">Log in to see your passes and saved spots.</p>
+
+        <div class="tabs">
+          <button class="tab active" id="loginTab">Log in</button>
+          <button class="tab" id="registerTab">Register</button>
+        </div>
+
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" placeholder="Your password">
+          </div>
+          <label class="checkbox-row"><input type="checkbox" checked> Keep me logged in</label>
+          <button type="submit" class="btn btn-dark btn-big btn-full">Log in</button>
+          <p class="form-msg bad hidden" id="loginMsg"></p>
+        </form>
+
+        <form id="registerForm" class="hidden" novalidate>
+          <div class="form-group">
+            <label for="regName">Full name</label>
+            <input type="text" id="regName" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail" placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="regPassword">Password</label>
+            <input type="password" id="regPassword" placeholder="At least 8 characters">
+            <p class="hint">8+ characters with 1 uppercase letter, 1 number and 1 symbol.</p>
+          </div>
+          <div class="form-group">
+            <label for="regConfirm">Confirm password</label>
+            <input type="password" id="regConfirm" placeholder="Type it again">
+          </div>
+          <button type="submit" class="btn btn-orange btn-big btn-full">Create account</button>
+          <p class="form-msg hidden" id="registerMsg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/forms.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

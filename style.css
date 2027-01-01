@@ -1018,3 +1018,94 @@ button {
   left: 21px;
 }
 
+.auth {
+  display: flex;
+  min-height: 100vh;
+}
+
+.auth-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 44px 48px;
+  color: var(--white);
+  background: linear-gradient(rgba(15, 20, 32, 0.35), rgba(15, 20, 32, 0.9)), url("images/login-bg.jpg") center / cover;
+}
+
+.auth-left h2 {
+  font-size: 64px;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.auth-left p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 17px;
+  max-width: 420px;
+  margin-top: 16px;
+}
+
+.auth-right {
+  flex: 1;
+  padding: 40px 48px;
+}
+
+.guest-link {
+  display: block;
+  text-align: right;
+  font-weight: 600;
+}
+
+.auth-box {
+  max-width: 520px;
+  margin: 50px auto 0;
+}
+
+.auth-box h1 {
+  font-size: 54px;
+  letter-spacing: -0.045em;
+  margin-top: 30px;
+}
+
+.auth-box > p {
+  color: var(--gray);
+  margin-bottom: 26px;
+}
+
+.tabs {
+  display: flex;
+  padding: 5px;
+  border-radius: 999px;
+  background: var(--off-white);
+  margin-bottom: 26px;
+}
+
+.tab {
+  flex: 1;
+  height: 52px;
+  border-radius: 999px;
+  font-weight: 700;
+  color: var(--gray);
+}
+
+.tab.active {
+  background: var(--white);
+  color: var(--black);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.checkbox-row input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--orange);
+}
+
